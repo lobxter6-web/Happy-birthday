@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Purple Birthday Cake</title>
+    <style>
+        body {
+            background-color: #f0f0f0; /* Light gray background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .cake-container {
+            text-align: center;
+        }
+        #cake {
+            width: 300px;
+            cursor: pointer;
+            border-radius: 10px;
+            transition: transform 0.2s ease;
+        }
+        #cake:hover {
+            transform: scale(1.05); /* Zoom in slightly on hover */
+        }
+    </style>
+</head>
+<body>
+    <div class="cake-container">
+        <h1>Click To Make A Wish</h1>
+        <img id="cake" src="https://static.vecteezy.com/system/resources/previews/048/795/935/non_2x/delicious-two-tier-purple-birthday-cake-with-burning-candles-vector.jpg" alt="Purple Birthday Cake">
+    </div>
+    <script>
+        document.getElementById('cake').addEventListener('click', function() {
+            alert('Happy Birthday!, your wish has been sent to the universe, have a great day demilade!');
+        });
+    </script>
+</body>
+</html
